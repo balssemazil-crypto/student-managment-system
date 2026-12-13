@@ -1,8 +1,1 @@
-&#x20;Student Management System
-
-Project Status: Initial
-
-This project manages student records.
-
-Developed by: Team Gr2 05
-
+&#x20;Student Management SystemProject Status: InitialThis project manages student records.Developed by: Team Gr2 05Documentation updated by the development team.
